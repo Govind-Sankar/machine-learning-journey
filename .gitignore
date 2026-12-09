@@ -1,0 +1,6 @@
+digest.txt
+11 Credit Card Fraud Detection/data.csv
+13 Fake News Detector/True.csv
+13 Fake News Detector/Fake.csv
+*.csv
+*.joblib
