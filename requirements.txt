@@ -9,3 +9,5 @@ shap
 joblib
 jupyter
 ipykernel
+torch
+torchvision

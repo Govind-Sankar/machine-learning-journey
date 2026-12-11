@@ -4,3 +4,4 @@ digest.txt
 13 Fake News Detector/Fake.csv
 *.csv
 *.joblib
+data/

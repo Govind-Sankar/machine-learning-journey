@@ -13,6 +13,7 @@ The goal of this repository is to learn machine learning concepts by implementin
 * scikit-learn
 * Matplotlib & Seaborn
 * XGBoost & SHAP
+* PyTorch & torchvision
 
 ## Project Index
 
@@ -38,6 +39,7 @@ The goal of this repository is to learn machine learning concepts by implementin
 | 18 | [Titanic Survival Prediction](./18%20Titanic%20Survival) | Cross-Validation, Hyperparameter Tuning, Learning & ROC-AUC Curves |
 | 19 | [Mall Customers Clustering](./19%20Mall%20Customers%20Clustering) | DBSCAN |
 | 20 | [Explainable Phishing URL Detection](./20%20Explainable%20phishing%20URL%20detection) | XGBoost, Random Forest, SHAP |
+| 21 | [MNIST Handwritten Digit Recognition](./21%20MNIST%20Handwritten%20Digit%20Recognition) | PyTorch MLP, ReLU vs Sigmoid, SGD |
 
 ## Setup
 
