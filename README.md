@@ -40,6 +40,7 @@ The goal of this repository is to learn machine learning concepts by implementin
 | 19 | [Mall Customers Clustering](./19%20Mall%20Customers%20Clustering) | DBSCAN |
 | 20 | [Explainable Phishing URL Detection](./20%20Explainable%20phishing%20URL%20detection) | XGBoost, Random Forest, SHAP |
 | 21 | [MNIST Handwritten Digit Recognition](./21%20MNIST%20Handwritten%20Digit%20Recognition) | PyTorch MLP, ReLU vs Sigmoid, SGD |
+| 22 | [MNIST CNN Digit Recognition](./22%20MNIST%20CNN%20Digit%20Recognition) | PyTorch CNN, ReLU vs Sigmoid, Adam |
 
 ## Setup
 
